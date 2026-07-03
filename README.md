@@ -11,5 +11,4 @@ Building things, breaking things, figuring out why they broke.<br><br>Currently 
 ![](https://streak-stats.demolab.com/?user=ChaitanyaLabs&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ChaitanyaLabs&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=ChaitanyaLabs&theme=radical&no-frame=false&no-bg=false&margin-w=4)
